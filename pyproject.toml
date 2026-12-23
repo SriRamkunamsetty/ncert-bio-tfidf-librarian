@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ncert-bio-tfidf-librarian"
+version = "1.0.0"
+description = "Production-grade TF-IDF & cosine similarity retriever for NCERT Biology RAG (Task 04)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ncert-librarian = "retrieve:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

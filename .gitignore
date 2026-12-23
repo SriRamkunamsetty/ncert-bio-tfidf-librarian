@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+generated/
+NCERT_RAG_DATA/
+*.pdf
+*.jsonl
+*.pkl
+*.joblib
+.DS_Store
+Thumbs.db
